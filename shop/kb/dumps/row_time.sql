@@ -1,0 +1,5 @@
+INSERT INTO "row_time" ("row_key", "created_at", "updated_at", "said") VALUES ('chunk_node:chk.ee4b7638e5976456|cla.shop-code/orders.py::Order', '2026-12-24T19:56:17Z', '2026-12-24T19:56:17Z', '3dfcc1885f4dabbc');
+INSERT INTO "row_time" ("row_key", "created_at", "updated_at", "said") VALUES ('edge:fn.shop-code/orders.py::create_order|calls|cla.shop-code/orders.py::Order', '2026-12-24T19:56:17Z', '2026-12-24T19:56:17Z', '3ce863086a8d311d');
+INSERT INTO "row_time" ("row_key", "created_at", "updated_at", "said") VALUES ('node:document.shop-docs/faq.md', '2026-12-24T19:56:17Z', '2026-12-24T19:56:17Z', '2a1426aaab2eabda');
+INSERT INTO "row_time" ("row_key", "created_at", "updated_at", "said") VALUES ('node:document.shop-docs/refund-policy.md', '2026-12-24T19:56:17Z', '2026-12-24T19:56:17Z', '7ecfdbb28b306577');
+INSERT INTO "row_time" ("row_key", "created_at", "updated_at", "said") VALUES ('node:document.shop-docs/shipping.md', '2026-12-24T19:56:17Z', '2026-12-24T19:56:17Z', '88b86210761e74d2');

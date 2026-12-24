@@ -1,0 +1,8 @@
+pack = "packs/code-repo"
+store = "sqlite"
+codec = "sqldump-4"
+cache = "sqlite-cache"
+
+[kb]
+id = "913b049bb6ae4b1ca9cfb9cea65edff1"
+visibility = "public"
