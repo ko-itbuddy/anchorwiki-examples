@@ -1,0 +1,14 @@
+INSERT INTO "node_function_param" ("node_uid", "n", "seq", "name", "type", "optional", "keywords", "variadic") VALUES ('0F9BQNN0V68BM', 0, 0, 'amount', 'int', 0, 0, 0);
+INSERT INTO "node_function_param" ("node_uid", "n", "seq", "name", "type", "optional", "keywords", "variadic") VALUES ('0F9BQNN0V68BM', 0, 1, 'coupon_code', 'str | None', 0, 0, 0);
+INSERT INTO "node_function_param" ("node_uid", "n", "seq", "name", "type", "optional", "keywords", "variadic") VALUES ('090XX2KJSRD81', 0, 0, 'coupon_code', 'str | None', 0, 0, 0);
+INSERT INTO "node_function_param" ("node_uid", "n", "seq", "name", "type", "optional", "keywords", "variadic") VALUES ('00HMR4Y0V4RKS', 0, 0, 'order', 'Order', 0, 0, 0);
+INSERT INTO "node_function_param" ("node_uid", "n", "seq", "name", "type", "optional", "keywords", "variadic") VALUES ('01GBTWB1WEYTA', 0, 0, 'order_id', 'str', 0, 0, 0);
+INSERT INTO "node_function_param" ("node_uid", "n", "seq", "name", "type", "optional", "keywords", "variadic") VALUES ('01GBTWB1WEYTA', 0, 1, 'item', 'str', 0, 0, 0);
+INSERT INTO "node_function_param" ("node_uid", "n", "seq", "name", "type", "optional", "keywords", "variadic") VALUES ('01GBTWB1WEYTA', 0, 2, 'amount', 'int', 0, 0, 0);
+INSERT INTO "node_function_param" ("node_uid", "n", "seq", "name", "type", "optional", "keywords", "variadic") VALUES ('01GBTWB1WEYTA', 0, 3, 'coupon_code', 'str | None', 1, 0, 0);
+INSERT INTO "node_function_param" ("node_uid", "n", "seq", "name", "type", "optional", "keywords", "variadic") VALUES ('0850SXA27P1BT', 0, 0, 'order_id', 'str', 0, 0, 0);
+INSERT INTO "node_function_param" ("node_uid", "n", "seq", "name", "type", "optional", "keywords", "variadic") VALUES ('0850SXA27P1BT', 0, 1, 'amount', 'int', 0, 0, 0);
+INSERT INTO "node_function_param" ("node_uid", "n", "seq", "name", "type", "optional", "keywords", "variadic") VALUES ('072J0ASTX0MAA', 0, 0, 'order_id', 'str', 0, 0, 0);
+INSERT INTO "node_function_param" ("node_uid", "n", "seq", "name", "type", "optional", "keywords", "variadic") VALUES ('072J0ASTX0MAA', 0, 1, 'amount', 'int', 0, 0, 0);
+INSERT INTO "node_function_param" ("node_uid", "n", "seq", "name", "type", "optional", "keywords", "variadic") VALUES ('0E1N1A9JE60H3', 0, 0, 'order', 'Order', 0, 0, 0);
+INSERT INTO "node_function_param" ("node_uid", "n", "seq", "name", "type", "optional", "keywords", "variadic") VALUES ('02XYWNVM9474B', 0, 0, 'order', 'Order', 0, 0, 0);

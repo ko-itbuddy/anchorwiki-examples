@@ -1,0 +1,14 @@
+INSERT INTO "chunk_anchor_extra" ("chunk_uid", "field", "val_type", "val_text", "val_int", "val_real") VALUES ('07RR8KSHXY0DF', 'blob_sha', 'str', 'a00950dc0d4ee94184d693df9c16dfbb2707f3e8', NULL, NULL);
+INSERT INTO "chunk_anchor_extra" ("chunk_uid", "field", "val_type", "val_text", "val_int", "val_real") VALUES ('0NBE7V7VJE862', 'blob_sha', 'str', '551ead6552e251b1043cf30057597436c52917a5', NULL, NULL);
+INSERT INTO "chunk_anchor_extra" ("chunk_uid", "field", "val_type", "val_text", "val_int", "val_real") VALUES ('09CZZ6T6N5339', 'blob_sha', 'str', '9edfa2a3b61cb9ae8b73d8f1d36c2e57ff196e9a', NULL, NULL);
+INSERT INTO "chunk_anchor_extra" ("chunk_uid", "field", "val_type", "val_text", "val_int", "val_real") VALUES ('0HM97WJ143XB1', 'blob_sha', 'str', '6ee127d3a6f6b746d58d269564c6a0d711944a96', NULL, NULL);
+INSERT INTO "chunk_anchor_extra" ("chunk_uid", "field", "val_type", "val_text", "val_int", "val_real") VALUES ('0S3A9E6Q1V4R7', 'blob_sha', 'str', '9edfa2a3b61cb9ae8b73d8f1d36c2e57ff196e9a', NULL, NULL);
+INSERT INTO "chunk_anchor_extra" ("chunk_uid", "field", "val_type", "val_text", "val_int", "val_real") VALUES ('0JGHMN182JBF6', 'blob_sha', 'str', '9edfa2a3b61cb9ae8b73d8f1d36c2e57ff196e9a', NULL, NULL);
+INSERT INTO "chunk_anchor_extra" ("chunk_uid", "field", "val_type", "val_text", "val_int", "val_real") VALUES ('0EGNYTWKQNZEV', 'blob_sha', 'str', '6ee127d3a6f6b746d58d269564c6a0d711944a96', NULL, NULL);
+INSERT INTO "chunk_anchor_extra" ("chunk_uid", "field", "val_type", "val_text", "val_int", "val_real") VALUES ('0HW34C3STPAY5', 'blob_sha', 'str', '6ee127d3a6f6b746d58d269564c6a0d711944a96', NULL, NULL);
+INSERT INTO "chunk_anchor_extra" ("chunk_uid", "field", "val_type", "val_text", "val_int", "val_real") VALUES ('0QX5V2V81N1CP', 'blob_sha', 'str', '551ead6552e251b1043cf30057597436c52917a5', NULL, NULL);
+INSERT INTO "chunk_anchor_extra" ("chunk_uid", "field", "val_type", "val_text", "val_int", "val_real") VALUES ('0NJMVRAWNWW6P', 'blob_sha', 'str', 'a00950dc0d4ee94184d693df9c16dfbb2707f3e8', NULL, NULL);
+INSERT INTO "chunk_anchor_extra" ("chunk_uid", "field", "val_type", "val_text", "val_int", "val_real") VALUES ('07526Z061FBBE', 'blob_sha', 'str', '9edfa2a3b61cb9ae8b73d8f1d36c2e57ff196e9a', NULL, NULL);
+INSERT INTO "chunk_anchor_extra" ("chunk_uid", "field", "val_type", "val_text", "val_int", "val_real") VALUES ('0627PH0CPQH9K', 'blob_sha', 'str', 'a00950dc0d4ee94184d693df9c16dfbb2707f3e8', NULL, NULL);
+INSERT INTO "chunk_anchor_extra" ("chunk_uid", "field", "val_type", "val_text", "val_int", "val_real") VALUES ('01QRJE2GAY4ZK', 'blob_sha', 'str', '551ead6552e251b1043cf30057597436c52917a5', NULL, NULL);
+INSERT INTO "chunk_anchor_extra" ("chunk_uid", "field", "val_type", "val_text", "val_int", "val_real") VALUES ('0EQMND0RWE6HH', 'blob_sha', 'str', 'a00950dc0d4ee94184d693df9c16dfbb2707f3e8', NULL, NULL);
