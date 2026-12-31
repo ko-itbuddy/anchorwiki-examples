@@ -2,9 +2,9 @@
  "made_of": {
   ".gitattributes": "6313b56c57848efce05faa7aa7e901ccfc2886ea",
   ".gitignore": "284733a1b4fc1f34d3be0282f68a93da489a5c36",
-  "LICENSE": "f6eea679bed5fd304d08877a029cac9ba631f159",
-  "README.en.md": "3c8cda195a818b63f3a6a6e2616e998ec1350983",
-  "README.md": "aaf457ee39b8bcd0687d4ab1efe398fc45afc2ec",
+  "LICENSE": "fb7b82e5f61f502bf618daec1e8e7fb95c29c28c",
+  "README.en.md": "4f104695e1a5cebe470fdc50da7a98c83f9ec935",
+  "README.md": "06713a2540cc480df91d6c81d912fb31e4519b8f",
   "bookshop/api/src/main/java/bookshop/BookController.java": "3a23c2036b51df0328e3ac8428fecaa98e4e6f0a",
   "bookshop/api/src/main/java/bookshop/BookStore.java": "22fbd07db2a1612b18ebafa1e0bff8ce1783fbdb",
   "bookshop/api/src/main/java/bookshop/OrderController.java": "8d583e64ae00f57f061ffe323b177d1c63f41308",
